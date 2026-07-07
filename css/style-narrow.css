@@ -1,0 +1,21 @@
+/*
+	Arcana by HTML5 UP
+	html5up.net | @n33co
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+*/
+
+/* Basic */
+
+	body, input, select, textarea {
+		font-size: 12pt;
+		line-height: 1.5em;
+	}
+	
+	.header-wrapper
+	{
+		width:0%;
+		background-color: #fff;
+		height:0px;
+		margin-top: 0px;
+		margin-left: 0px;
+	}

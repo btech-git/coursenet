@@ -1,0 +1,59 @@
+<div class="wide form">
+
+<?php $form = $this->beginWidget('CActiveForm', array(
+	'action'=>Yii::app()->createUrl($this->route),
+	'method'=>'get',
+)); ?>
+
+	<div class="row">
+		<?php echo $form->label($model, 'id'); ?>
+		<?php echo $form->textField($model, 'id'); ?>
+	</div>
+
+	<div class="row">
+		<?php echo $form->label($model, 'code'); ?>
+		<?php echo $form->textField($model, 'code', array('size'=>10, 'maxlength'=>10)); ?>
+	</div>
+
+	<div class="row">
+		<?php echo $form->label($model, 'name'); ?>
+		<?php echo $form->textField($model, 'name', array('size'=>60, 'maxlength'=>60)); ?>
+	</div>
+
+	<div class="row">
+		<?php echo $form->label($model, 'number_of_student'); ?>
+		<?php echo $form->textField($model, 'number_of_student'); ?>
+	</div>
+
+	<div class="row">
+		<?php echo $form->label($model, 'file_extension'); ?>
+		<?php echo $form->textField($model, 'file_extension', array('size'=>10, 'maxlength'=>10)); ?>
+	</div>
+
+	<div class="row">
+		<?php echo $form->label($model, 'description'); ?>
+		<?php echo $form->textArea($model, 'description', array('rows'=>6, 'cols'=>50)); ?>
+	</div>
+
+	<div class="row">
+		<?php echo $form->label($model, 'material_id'); ?>
+		<?php echo $form->textField($model, 'material_id'); ?>
+	</div>
+
+	<div class="row">
+		<?php echo $form->label($model, 'shift_package_id'); ?>
+		<?php echo $form->textField($model, 'shift_package_id'); ?>
+	</div>
+
+	<div class="row">
+		<?php echo $form->label($model, 'is_inactive'); ?>
+		<?php echo $form->textField($model, 'is_inactive'); ?>
+	</div>
+
+	<div class="row buttons">
+		<?php echo CHtml::submitButton('Search'); ?>
+	</div>
+
+<?php $this->endWidget(); ?>
+
+</div><!-- search-form -->

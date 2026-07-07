@@ -1,0 +1,167 @@
+/*Home*/
+.trainingProgramDiv .trainingProgram {
+	padding:  0px;	/*removes section padding*/
+}
+
+.trainingBox {
+	height: 250px;
+	padding: 20px;
+	background: #E9E9E9;
+}
+
+.training-text-separator
+{
+	height: 20px;
+}
+
+.separator-journal-home
+{
+	height: 10px;
+}
+
+.text-journal-home
+{
+	line-height: 20px;
+	font-size: 12px;
+}
+
+.title-about-home
+{
+	margin-bottom: 20px;
+	margin-top: -10px
+}
+
+section.6u.12u(narrower).latestJournal
+{
+	padding:10px;
+}
+
+/*.da-slide-current .da-img.banner {
+    left: 0%;
+    opacity: 1;
+}*/
+
+.da-slide.banner {
+    padding: 0px;
+}
+
+.da-slide.banner .da-img {
+    width: 100%;
+    height: auto;
+}
+
+.da-img.banner {
+    margin-left: 0px;
+    margin-top: 8px;
+}
+
+.da-slide-current .da-img 
+{
+	left:0%;
+}
+
+div.da-img.banner
+{
+	left:0%;
+}
+
+/*Drop down*/
+.dropotron.level-0 {
+	background-color: #CC2929;
+	color: #eee;
+	min-width: 0;
+}
+
+/*Contact*/
+.contactSubmitButton {
+	border: 0;
+	background-color: #222;
+	color: #eee;
+	font-family: helvetica;
+}
+
+#yw0_button
+{
+	cursor: pointer;
+	position:relative;
+	top:-12px;
+}
+
+/*Register*/
+.registerTop .registerIcon {
+	display: inline-block;
+	width: 23%;
+}
+
+.registerLeft {
+	display: inline-block;
+	vertical-align: top;
+	width: 25%;
+}
+
+.registerLeft img {
+	border-radius: 20px;
+	width: 75%;
+}
+
+.registerRight {
+	display: inline-block;
+	margin-left: auto;
+	margin-right: auto;
+	padding: 20px;
+	width: 60%;
+}
+
+/*Journal*/
+
+.journal-right{
+	width: 27%;
+	float:left;
+	text-align: left;
+	position: relative;
+	margin-top: 14px;
+/*	padding-left: 10px;*/
+}
+
+.journal-right center{
+	padding-bottom: 5px;
+}
+
+.related-topic
+{
+	margin-left: 20px;
+}
+
+.wrapper-date-tab
+{
+	margin-top: -20px;
+}
+
+.date-tab-journal
+{
+	font-size: 0.9em;
+}
+
+/*Footer*/
+.footer-separator
+{
+	height: 80px;
+}
+
+.footer-contact-img.message {
+    margin-right: 3px;
+}
+
+
+.container.bod
+{
+/*	width: 100%;*/
+}
+
+
+/* About Page */
+
+.container.vision
+{
+	width: 60%;
+}

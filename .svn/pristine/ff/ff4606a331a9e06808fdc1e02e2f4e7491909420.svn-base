@@ -1,0 +1,380 @@
+/*
+	Arcana by HTML5 UP
+	html5up.net | @n33co
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+*/
+
+/* Basic */
+
+	body, input, select, textarea {
+		font-size: 11pt;
+		line-height: 1.35em;
+	}
+
+	h2 {
+		font-size: 1.25em;
+		letter-spacing: 0;
+		line-height: 1.35em;
+	}
+
+	h3 {
+		font-size: 1em;
+		letter-spacing: 0;
+		line-height: 1.35em;
+	}
+
+	header p {
+		margin-top: -0.5em;
+		font-size: 1em;
+	}
+
+	header.major {
+		padding: 0 20px;
+	}
+
+		header.major h2 {
+			font-size: 1.25em;
+		}
+
+		header.major p {
+			top: 0;
+			margin-top: 1.25em;
+			font-size: 1em;
+		}
+
+/* Lists */
+
+	ul.menu li {
+		border: 0;
+		padding: 0;
+		margin: 0;
+		display: block;
+		line-height: 2em;
+	}
+
+/* Banner */
+
+	#banner {
+		height: 18em;
+	}
+
+/* Wrapper */
+
+	.wrapper {
+		padding: 2em 0 1px 0;
+	}
+	
+	
+	.da-slider{
+
+	
+/*		*/
+	width: 95%;
+	}
+	
+	
+	/* Facilities Box */
+	
+	section.facilities-box
+	{
+		width: 100%;
+/*		height:220px;*/
+		margin-left: auto;
+		margin-right: auto;
+	}
+	
+	/* INDEX */
+	
+	.wrapper.style1.about {
+		 margin-top: 82px;
+	}
+	
+	.title-line {
+		width: 15%;
+		margin-bottom: 25px;
+	}
+	
+	.inner-testimonial.home {
+/*		 top: 0%;*/
+	}
+	
+	img.round-img {
+		margin-left: -20px;
+	
+	}
+	
+	.latestJournal, .trainingProgram {
+		
+		width: 100%;
+		margin-left: 10px;
+
+	}
+	.latestJournal
+	{
+		margin-left: 0px;
+	}
+	img.round-img {
+		width: 45%;
+	}
+	.box.post2.about .inner {
+		padding-top: 0px;
+		margin-left:10px;
+	}
+	
+	.container.home.journal
+	{
+		width: 90%;
+		margin-left: 10px;
+		padding-left:5px;
+		padding-top:20px;
+	}
+	
+	div.box.post2.journal {
+		width: 120%;
+		min-height: 200px;
+		 max-height: 320px;
+		 margin-left:-20px;
+	}
+	
+	.container.home.journal {
+		border-width: 0px;
+	}
+	
+	section .container.header {
+		background-color: transparent;
+	}
+	
+	.top-separator {
+		margin-top: -47px;
+	}
+	
+	.top-separator-breadcumbs {
+		padding-right: 20px;
+	}
+	
+	.trainingProgramDiv {
+		margin-left: -20px;
+	}
+	
+	.partner-title, .contact-title {
+		width: 100%;
+	}
+	
+	.box.post2 .inner {
+	
+		padding-top: 0px;
+		margin-left: calc(45% + 22px);
+	}
+	/* ABOUT PAGE */
+	
+	
+	div.container.facilities {
+		margin-bottom: 30px;
+		font-size: 14px;
+		text-align: justify;
+		padding: 10px;
+		padding-left:30px;
+	}
+	
+	
+	.container.bod.inner {
+		width: 100%;
+	}
+	
+	.box.post2 .image {
+		width: 45%;
+		margin-left: 12px;
+		margin-right: 10px;
+	}
+	
+	.overlay {
+		width: 100%;
+		left: -17px;
+	}
+	
+	.contact-footer {
+		vertical-align: middle;
+		height: 50px;
+		margin-right: auto;
+		margin-bottom: 20px;
+		width: 120%;
+		margin-left: -10px;
+	}
+	
+	.footer-contact-text {
+		 margin-top: 10px;
+	}
+	
+	div.simpleTabsContent {
+		width: 111%;
+		margin-left: -14px;
+	}
+	
+	.facilities-box-div {
+		margin-left: -20px;
+	}
+	
+	/* JOURNAL PAGE */
+	
+	.btn-read-more {
+		left: 0px;
+	}
+	
+	.journal-box {
+		 margin-left: 10px;
+	}
+	
+	/* TRAINING PAGE */
+	
+	section .container.training, div.container.vission {
+		width: 100%;
+		margin-left:-10px;
+	}
+	
+	.trainingBox {
+		height: auto;
+	}
+	
+	.training-text-separator {
+		height: 5px;
+	}
+	
+	.program-box.detail {
+		margin: 0px;
+	}
+
+	/* PROMOTION PAGE */
+	
+	.promotion-title {
+		font-size: 36px;
+	}
+	
+	/* PARTNER PAGE */
+	
+	section .container.partner {
+		width:95%;
+	}
+	
+	/* TESTIMONIAL PAGE */
+	
+	.box.post4:hover .inner-testimonial
+	{
+		background-size: cover; 
+		
+	}
+	
+	/* JOURNAL PAGE */
+	
+	ul.simpleTabsNavigation.journal {
+
+		width: 120%;
+		margin: 15px 0px 10px -25px;
+	}
+	
+	.journal-right img
+	{
+		margin-top: 40px;
+	}
+	
+	
+	/* MY PROFILE PAGE */
+	
+	.imageBox {
+
+		height: 300px;
+		width: 300px;
+	}
+	
+	.cropped img
+	  {
+		 width: 80%;
+	  }
+	
+	/* FOOTER */
+	
+/*	#footer .copyright {
+		width: 130%;
+		left: -30px;
+		position: relative;
+		bottom: -30px;
+	}*/
+	
+	.footer-info-wrapper
+	{
+		width: 100%;
+		float:none;
+	}
+	
+	.footer-separator {
+		height: 20px;
+	}
+	
+	.clear.footer
+	{
+		float:none;
+	}
+	
+	#footer span {
+		color: #FFF;
+		font-size: 12px;
+	}
+	
+	
+	/* CONTACT PAGE */
+	
+	section .container.testimonial {
+		 padding: 0px;
+		 padding-top:30px;
+	}
+	
+	/* POP UP */
+	
+	.errorMessage {
+		margin-top: 0px;
+		margin-bottom: 10px;
+	}
+	
+	
+	/* MY PROFILE PAGE */
+	
+	.left-profile {
+		width: 50%;
+		margin-left: auto;
+		margin-right: auto;
+		float:none;
+	}
+	
+	.right-profile {
+		width: 100%;
+		margin-top: 25px;
+	}
+	.td-title
+	{
+		width: 50%;
+	}
+	
+	.row-registration-profile .profileInput {
+		width: 60%;
+	}
+	
+	.contact-center.profile
+	{
+		width: 100%;
+		margin-left: auto;
+		margin-right: auto;
+		padding:0px;
+	}
+	
+	.row-registration.button {
+		width: 100%;
+	}
+	
+	.btn-registration {
+		padding: 9px 0px;
+	}
+	
+	/* REGISTER PAGE */
+	
+	.registerRight {
+		width: 100%;
+	}
